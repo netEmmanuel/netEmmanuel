@@ -4,19 +4,21 @@ from html import escape
 
 INFO = [
     ("role", "DevOps engineer"),
+    ("before", "software engineer"),
     ("location", "United Kingdom"),
-    ("uptime", "on GitHub since 2015"),
-    ("languages", "TypeScript, Swift, Python"),
-    ("also", "JavaScript, PHP, Java, C#"),
-    ("web", "React, Next.js, Node, Laravel"),
-    ("mobile", "SwiftUI, React Native"),
-    ("cloud", "GCP, Azure, Docker"),
+    ("cloud", "Azure, AKS"),
+    ("kubernetes", "Helm, Istio, autoscaling"),
+    ("infra", "Terraform, Terragrunt"),
+    ("ci/cd", "Azure DevOps, Jenkins"),
+    ("security", "JFrog Xray, SonarQube"),
+    ("monitoring", "Datadog, AppDynamics"),
+    ("code", "Python, TypeScript, Bash"),
     ("offline", "football, piano, family"),
 ]
 PROJECTS = [
     ("letter-lifeline", "official letters, explained", "open source"),
     ("linux_helper_cli", "Linux system info tool", "Node.js"),
-    ("jenkins_demo", "Jenkins demo project", "CI/CD"),
+    ("laravel_elasticsearch", "PHP, Nginx and search stack", "Docker"),
 ]
 FONT = {
     "E": ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],

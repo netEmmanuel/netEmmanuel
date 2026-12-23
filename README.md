@@ -9,13 +9,18 @@
 role: DevOps engineer
 previously: Software engineer
 cloud: Microsoft Azure
-kubernetes: [AKS, Helm, Istio, Horizontal Pod Autoscaler]
-infrastructure_as_code: [Terraform, Terragrunt]
+kubernetes: [AKS, Helm, Istio]
+iac: [Terraform, Terragrunt]
 containers: Docker
 ci_cd: [Azure DevOps, Jenkins]
 security: [JFrog Xray, SonarQube]
-monitoring: [Splunk, Datadog, AppDynamics]
-code: [Python, TypeScript, JavaScript, Java, PHP, Bash]
+monitoring:
+  - Splunk
+  - Datadog
+  - AppDynamics
+code:
+  - [Python, Bash, TypeScript]
+  - [JavaScript, Java, PHP]
 ```
 
 ### `$ cat now.md`

@@ -8,12 +8,13 @@
 ```yaml
 role: DevOps engineer
 previously: Software engineer
-cloud: [Azure, AKS, Docker]
-kubernetes: [Helm, Istio, mutual TLS, Horizontal Pod Autoscaler]
+cloud: Microsoft Azure
+kubernetes: [AKS, Helm, Istio, Horizontal Pod Autoscaler]
 infrastructure_as_code: [Terraform, Terragrunt]
+containers: Docker
 ci_cd: [Azure DevOps, Jenkins]
 security: [JFrog Xray, SonarQube]
-monitoring: [Datadog, AppDynamics]
+monitoring: [Splunk, Datadog, AppDynamics]
 code: [Python, TypeScript, JavaScript, Java, PHP, Bash]
 ```
 
